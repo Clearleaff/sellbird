@@ -569,7 +569,7 @@ class Brain:
             logger.error("GEMINI_API_KEY environment variable not set")
             return ""
         
-        model = self.model or "gemini-2.5-flash"
+        model = self.model or "gemini-3.1-pro-preview"
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         
         headers = {"Content-Type": "application/json"}
